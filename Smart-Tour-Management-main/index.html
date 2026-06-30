@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Smart Tour — plan like a travel app: destinations, hotels, trip budget by place and days, and SIM shop locations near major airports.">
+    <meta name="keywords" content="tourism, travel, tour management, hotel booking, budget planner, trip planning">
+    <meta name="author" content="Smart Tour Management">
+    <title>Smart Tour — Destinations, Stays, Budget &amp; Airport SIMs</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Leaflet CSS for Maps -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="css/main.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <svg class="brand-icon" width="32" height="32" viewBox="0 0 32 32" fill="none"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path d="M16 2L4 8V16C4 23.732 9.641 28 16 30C22.359 28 28 23.732 28 16V8L16 2Z"
+                        fill="url(#gradient1)" />
+                    <path
+                        d="M16 10C13.791 10 12 11.791 12 14C12 16.209 13.791 18 16 18C18.209 18 20 16.209 20 14C20 11.791 18.209 10 16 10Z"
+                        fill="white" />
+                    <defs>
+                        <linearGradient id="gradient1" x1="4" y1="2" x2="28" y2="30">
+                            <stop stop-color="#e53935" />
+                            <stop offset="1" stop-color="#c62828" />
+                        </linearGradient>
+                    </defs>
+                </svg>
+                <span class="brand-text">Smart<span class="brand-accent">Tour</span></span>
+            </div>
+
+            <ul class="nav-menu" id="navMenu">
+                <li class="nav-item"><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+                <li class="nav-item"><a href="#destinations" class="nav-link"
+                        data-section="destinations">Destinations</a></li>
+                <li class="nav-item"><a href="#hotels" class="nav-link" data-section="hotels">Hotels</a></li>
+                <li class="nav-item"><a href="#budget" class="nav-link" data-section="budget">Budget Planner</a></li>
+                <li class="nav-item"><a href="#utilities" class="nav-link" data-section="utilities">Utilities</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button class="btn btn-ghost" id="loginBtn">Login</button>
+                <button class="btn btn-mmt" id="registerBtn">Sign Up</button>
+                <div class="user-profile" id="userProfile" style="display: none;">
+                    <div class="user-avatar-wrap">
+                        <span id="userInitials" class="user-initials"></span>
+                    </div>
+                    <span class="user-name" id="userName"></span>
+                    <button class="btn btn-ghost btn-sm" id="logoutBtn">Logout</button>
+                </div>
+            </div>
+
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main id="mainContent">
+        <!-- ======= HOME SECTION ======= -->
+        <section id="home" class="section active">
+
+            <!-- MMT Hero with Search -->
+            <div class="mmt-hero">
+                <div class="mmt-hero-bg">
+                    <div class="hero-orb hero-orb-1"></div>
+                    <div class="hero-orb hero-orb-2"></div>
+                    <div class="hero-orb hero-orb-3"></div>
+                </div>
+                <div class="mmt-hero-content">
+                    <p class="hero-tagline">🌍 Your Complete Tourist Guide</p>
+                    <h1 class="mmt-hero-title">Plan Your <span class="gradient-text">Dream Journey</span></h1>
+                    <p class="mmt-hero-subtitle">Explore destinations → Discover top places → Find hotels → Plan budget → Get connected — Your complete travel companion</p>
+
+                    <!-- Search Tabs (MMT-style) -->
+                    <div class="mmt-search-box">
+                        <div class="search-tabs">
+                            <button class="search-tab active" data-tab="destinations" id="tab-destinations">
+                                <span class="tab-icon">🗺️</span> 1. Explore Places
+                            </button>
+                            <button class="search-tab" data-tab="hotels" id="tab-hotels">
+                                <span class="tab-icon">🏨</span> 2. Find Hotels
+                            </button>
+                            <button class="search-tab" data-tab="budget" id="tab-budget">
+                                <span class="tab-icon">💰</span> 3. Plan Budget
+                            </button>
+                            <button class="search-tab" data-tab="sim" id="tab-sim">
+                                <span class="tab-icon">📱</span> 4. Get Connected
+                            </button>
+                        </div>
+
+                        <!-- Destinations search panel -->
+                        <div class="search-panel active" id="panel-destinations">
+                            <div class="search-panel-inner">
+                                <div class="search-field-main">
+                                    <span class="search-field-icon">🔍</span>
+                                    <input type="text" id="heroDestSearch" class="hero-search-input" placeholder="Search destinations, cities, countries...">
+                                </div>
+                                <div class="search-field-select">
+                                    <span class="search-field-icon">🏷️</span>
+                                    <select id="heroCategorySelect" class="hero-search-select">
+                                        <option value="">All Categories</option>
+                                        <option value="beach">🏖️ Beach</option>
+                                        <option value="mountain">⛰️ Mountain</option>
+                                        <option value="city">🏙️ City</option>
+                                        <option value="cultural">🏛️ Cultural</option>
+                                        <option value="adventure">🧗 Adventure</option>
+                                    </select>
+                                </div>
+                                <button class="btn btn-search" id="heroSearchBtn">Search</button>
+                            </div>
+                        </div>
+
+                        <!-- Hotels search panel -->
+                        <div class="search-panel" id="panel-hotels">
+                            <div class="search-panel-inner">
+                                <div class="search-field-main">
+                                    <span class="search-field-icon">🔍</span>
+                                    <input type="text" id="heroHotelSearch" class="hero-search-input" placeholder="Search hotels by city or name...">
+                                </div>
+                                <div class="search-field-select">
+                                    <span class="search-field-icon">💲</span>
+                                    <select id="heroHotelPrice" class="hero-search-select">
+                                        <option value="">Any Budget</option>
+                                        <option value="budget">Budget Stay</option>
+                                        <option value="moderate">Moderate</option>
+                                        <option value="luxury">Luxury</option>
+                                    </select>
+                                </div>
+                                <button class="btn btn-search" id="heroHotelBtn">Find Hotels</button>
+                            </div>
+                        </div>
+
+                        <!-- Budget panel -->
+                        <div class="search-panel" id="panel-budget">
+                            <div class="search-panel-inner">
+                                <div class="search-field-main">
+                                    <span class="search-field-icon">📍</span>
+                                    <select id="heroBudgetDest" class="hero-search-input" style="cursor:pointer;">
+                                        <option value="">Select destination</option>
+                                    </select>
+                                </div>
+                                <div class="search-field-select">
+                                    <span class="search-field-icon">📅</span>
+                                    <input type="number" id="heroBudgetDays" class="hero-search-select" placeholder="Days" min="1" max="365" value="5">
+                                </div>
+                                <button class="btn btn-search" id="heroBudgetBtn">Estimate Budget</button>
+                            </div>
+                        </div>
+
+                        <!-- SIM panel -->
+                        <div class="search-panel" id="panel-sim">
+                            <div class="search-panel-inner">
+                                <div class="search-field-main">
+                                    <span class="search-field-icon">🌍</span>
+                                    <select id="heroSimDest" class="hero-search-input" style="cursor:pointer;">
+                                        <option value="">Select city / destination</option>
+                                    </select>
+                                </div>
+                                <button class="btn btn-search" id="heroSimBtn">Find SIM Shops</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Quick stats -->
+                    <div class="hero-stats">
+                        <div class="hero-stat">
+                            <span class="stat-number">500+</span>
+                            <span class="stat-label">Destinations</span>
+                        </div>
+                        <div class="hero-stat-divider"></div>
+                        <div class="hero-stat">
+                            <span class="stat-number">1000+</span>
+                            <span class="stat-label">Hotels</span>
+                        </div>
+                        <div class="hero-stat-divider"></div>
+                        <div class="hero-stat">
+                            <span class="stat-number">50+</span>
+                            <span class="stat-label">Countries</span>
+                        </div>
+                        <div class="hero-stat-divider"></div>
+                        <div class="hero-stat">
+                            <span class="stat-number">Free</span>
+                            <span class="stat-label">Always</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- How It Works — Complete Tourist Guide Flow -->
+            <div class="how-it-works">
+                <div class="container">
+                    <h2 class="section-title">🎯 Your Complete Tourist Guide Flow</h2>
+                    <p class="section-subtitle">From dream destination to fully planned trip in just 4 steps</p>
+                    <div class="steps-flow">
+                        <div class="step-card" onclick="window.showSection('destinations')">
+                            <div class="step-number">1</div>
+                            <div class="step-icon">🗺️</div>
+                            <h3>Choose Destination</h3>
+                            <p>Explore 500+ curated places with top attractions, best time to visit, and insider tips.</p>
+                            <span class="step-cta">Explore Places →</span>
+                        </div>
+                        <div class="step-arrow">→</div>
+                        <div class="step-card" onclick="window.showSection('destinations')">
+                            <div class="step-number">2</div>
+                            <div class="step-icon">📍</div>
+                            <h3>Discover Top Places</h3>
+                            <p>Click any destination to see must-visit attractions with maps, tips, and local insights.</p>
+                            <span class="step-cta">See Attractions →</span>
+                        </div>
+                        <div class="step-arrow">→</div>
+                        <div class="step-card" onclick="window.showSection('hotels')">
+                            <div class="step-number">3</div>
+                            <div class="step-icon">🏨</div>
+                            <h3>Find Perfect Hotels</h3>
+                            <p>Destination-specific hotels with real photos, prices, and verified guest reviews.</p>
+                            <span class="step-cta">Book Stay →</span>
+                        </div>
+                        <div class="step-arrow">→</div>
+                        <div class="step-card" onclick="window.showSection('budget')">
+                            <div class="step-number">4</div>
+                            <div class="step-icon">�</div>
+                            <h3>Plan Complete Budget</h3>
+                            <p>Detailed cost breakdown showing exactly what's covered - hotels, food, transport & activities.</p>
+                            <span class="step-cta">Calculate Budget →</span>
+                        </div>
+                        <div class="step-arrow">→</div>
+                        <div class="step-card" onclick="window.showSection('home')">
+                            <div class="step-number">5</div>
+                            <div class="step-icon">📱</div>
+                            <h3>Get Connected</h3>
+                            <p>Find SIM shops near your destination airport with step-by-step setup guide.</p>
+                            <span class="step-cta">Find SIM Shop →</span>
+                        </div>
+                        <div class="step-arrow">→</div>
+                        <div class="step-card" onclick="window.showSection('utilities')">
+                            <div class="step-number">6</div>
+                            <div class="step-icon">�️</div>
+                            <h3>Travel Smart</h3>
+                            <p>Interactive maps, currency converter, and real-time navigation for your entire trip.</p>
+                            <span class="step-cta">Open Maps →</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Featured Destinations (home preview) -->
+            <div class="home-featured">
+                <div class="container">
+                    <div class="home-section-header">
+                        <div>
+                            <h2 class="section-title" style="text-align:left;">Popular Destinations</h2>
+                            <p class="section-subtitle" style="text-align:left;">Top-rated places loved by travellers</p>
+                        </div>
+                        <button class="btn btn-mmt-outline" onclick="window.showSection('destinations')">View All →</button>
+                    </div>
+                    <div class="home-dest-grid" id="homeFeaturedDests">
+                        <!-- Populated by JS -->
+                        <div class="dest-skeleton"></div>
+                        <div class="dest-skeleton"></div>
+                        <div class="dest-skeleton"></div>
+                        <div class="dest-skeleton"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Budget Quick Estimator -->
+            <div id="home-budget" class="home-tool-section">
+                <div class="container">
+                    <div class="home-section-header">
+                        <div>
+                            <h2 class="section-title" style="text-align:left;">Quick Budget Estimator</h2>
+                            <p class="section-subtitle" style="text-align:left;">Get a ballpark spend in seconds</p>
+                        </div>
+                        <a href="#" id="openFullBudgetPlanner" class="btn btn-mmt-outline">Full Planner →</a>
+                    </div>
+                    <div class="home-budget-layout">
+                        <div class="budget-form-card home-budget-card">
+                            <h3 class="home-card-heading">Your Trip Details</h3>
+                            <form id="homeBudgetForm">
+                                <div class="form-group">
+                                    <label for="homeBudgetDestination">Destination</label>
+                                    <select id="homeBudgetDestination" class="form-control" required>
+                                        <option value="">Select a destination</option>
+                                    </select>
+                                </div>
+                                <div class="form-row-home">
+                                    <div class="form-group">
+                                        <label for="homeTripDays">Days</label>
+                                        <input type="number" id="homeTripDays" class="form-control" min="1" max="365"
+                                            value="5" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="homeTravelers">Travelers</label>
+                                        <input type="number" id="homeTravelers" class="form-control" min="1" max="20"
+                                            value="1" required>
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <label for="homeMaxBudget">Max budget (optional)</label>
+                                    <input type="number" id="homeMaxBudget" class="form-control" min="0"
+                                        placeholder="e.g. 5000">
+                                </div>
+                                <button type="submit" class="btn btn-mmt btn-block">Calculate Estimate</button>
+                            </form>
+                            <p class="home-budget-link"><a href="#" id="openFullBudgetPlannerLink">Open full budget planner →</a></p>
+                        </div>
+                        <div class="budget-results home-budget-results" id="homeBudgetResults" style="display: none;">
+                            <div class="prediction-card">
+                                <h3>Estimated Total</h3>
+                                <div class="budget-amount" id="homePredictedBudget">$0</div>
+                                <p class="budget-note">Based on typical costs for this destination</p>
+                            </div>
+                            <div class="expense-breakdown" id="homeExpenseBreakdown"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SIM near Airport Section -->
+            <div id="home-sim" class="home-tool-section home-sim-section">
+                <div class="container">
+                    <div class="home-section-header">
+                        <div>
+                            <h2 class="section-title" style="text-align:left;">📱 SIM Card Near Your Airport</h2>
+                            <p class="section-subtitle" style="text-align:left;">Get connected the moment you land — no roaming charges</p>
+                        </div>
+                    </div>
+
+                    <!-- How it works steps -->
+                    <div id="simStepGuide"></div>
+
+                    <div class="home-sim-layout">
+                        <div class="budget-form-card home-sim-card">
+                            <h3 class="home-card-heading">Find SIM Shops</h3>
+                            <div class="form-group">
+                                <label for="homeSimDestination">🌍 Your Destination</label>
+                                <select id="homeSimDestination" class="form-control">
+                                    <option value="">— Select a destination —</option>
+                                </select>
+                            </div>
+                            <button type="button" class="btn btn-mmt btn-block" id="homeSimShowMap">📍 Show Airport SIM Shops</button>
+                            <div style="margin-top:10px; padding:10px 12px; background:rgba(102,126,234,0.07); border-radius:8px; border-left:3px solid #667eea;">
+                                <p style="font-size:12px; color:var(--text-muted); line-height:1.6;">📌 <strong>Note:</strong> SIM shop locations shown are near the main airport terminal of the selected destination. Bring your passport for SIM activation.</p>
+                            </div>
+                            <div id="homeSimShopList" class="home-sim-shop-list" style="margin-top:14px;"></div>
+                        </div>
+                        <div class="home-sim-map-wrap">
+                            <div id="homeSimMap" class="home-sim-map" role="region"
+                                aria-label="Map of airport and SIM shops"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- More Features Teaser -->
+            <div class="home-features-teaser">
+                <div class="container">
+                    <h2 class="section-title">More on Board</h2>
+                    <div class="features-grid">
+                        <div class="feature-card" onclick="window.showSection('utilities')">
+                            <div class="feature-icon">🧭</div>
+                            <h3>Maps &amp; Directions</h3>
+                            <p>Search any place and get driving directions from your location using OpenStreetMap.</p>
+                            <span class="feature-link">Open map →</span>
+                        </div>
+                        <div class="feature-card" onclick="window.showSection('utilities')">
+                            <div class="feature-icon">💱</div>
+                            <h3>Currency Converter</h3>
+                            <p>Instantly convert between USD, EUR, INR, JPY, GBP, AUD and more with live rates.</p>
+                            <span class="feature-link">Convert →</span>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon">⭐</div>
+                            <h3>Reviews &amp; Ratings</h3>
+                            <p>Read user reviews on destinations and hotels. Log in to share your own experience.</p>
+                            <span class="feature-link">Read reviews →</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======= DESTINATIONS SECTION ======= -->
+        <section id="destinations" class="section">
+            <div class="section-header">
+                <h2 class="section-title">Explore Destinations</h2>
+                <p class="section-subtitle">Find your next adventure from our curated list</p>
+                <div class="section-controls">
+                    <div class="search-bar-wrap">
+                        <span class="search-bar-icon">🔍</span>
+                        <input type="text" class="search-input" id="destinationSearch" placeholder="Search destinations, cities, countries...">
+                    </div>
+                    <div class="filter-group">
+                        <select class="filter-select" id="locationFilter">
+                            <option value="">All Locations</option>
+                        </select>
+                        <select class="filter-select" id="categoryFilter">
+                            <option value="">All Categories</option>
+                            <option value="beach">🏖️ Beach</option>
+                            <option value="mountain">⛰️ Mountain</option>
+                            <option value="city">🏙️ City</option>
+                            <option value="cultural">🏛️ Cultural</option>
+                            <option value="adventure">🧗 Adventure</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+            <div class="destinations-grid" id="destinationsGrid">
+                <!-- Destinations loaded dynamically -->
+            </div>
+        </section>
+
+        <!-- ======= HOTELS SECTION ======= -->
+        <section id="hotels" class="section">
+            <div class="section-header">
+                <h2 class="section-title">Find Your Perfect Stay</h2>
+                <p class="section-subtitle">Browse a destination first → click <strong>"View Hotels"</strong> → or search by city name below</p>
+                <div class="section-controls">
+                    <div class="search-bar-wrap">
+                        <span class="search-bar-icon">🔍</span>
+                        <input type="text" class="search-input" id="hotelSearch" placeholder="Search hotels by name or city...">
+                    </div>
+                    <div class="filter-group">
+                        <select class="filter-select" id="priceFilter">
+                            <option value="">Any Budget</option>
+                            <option value="budget">💚 Budget</option>
+                            <option value="moderate">💛 Moderate</option>
+                            <option value="luxury">💜 Luxury</option>
+                        </select>
+                        <select class="filter-select" id="ratingFilter">
+                            <option value="">Any Rating</option>
+                            <option value="4">⭐ 4+ Stars</option>
+                            <option value="3">⭐ 3+ Stars</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+            <div class="hotels-grid" id="hotelsGrid">
+                <!-- Hotels loaded dynamically -->
+            </div>
+        </section>
+
+        <!-- ======= BUDGET PLANNER SECTION ======= -->
+        <section id="budget" class="section">
+            <div class="section-header">
+                <h2 class="section-title">AI-Powered Budget Planner</h2>
+                <p class="section-subtitle">Smart spend estimates based on destination, duration & group size</p>
+            </div>
+            <div class="budget-container">
+                <div class="budget-form-card">
+                    <h3>Trip Details</h3>
+                    <form id="budgetForm">
+                        <div class="form-group">
+                            <label for="budgetDestination">Destination</label>
+                            <select id="budgetDestination" class="form-control" required>
+                                <option value="">Select a destination</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="tripDays">Number of Days</label>
+                            <input type="number" id="tripDays" class="form-control" min="1" max="365" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="travelers">Number of Travelers</label>
+                            <input type="number" id="travelers" class="form-control" min="1" max="20" value="1"
+                                required>
+                        </div>
+                        <div class="form-group">
+                            <label for="maxBudget">Max Budget (Optional)</label>
+                            <input type="number" id="maxBudget" class="form-control" min="0" placeholder="e.g. 5000">
+                        </div>
+                        <button type="submit" class="btn btn-mmt btn-block">Get Budget Estimate</button>
+                    </form>
+                </div>
+                <div class="budget-results" id="budgetResults" style="display: none;">
+                    <div class="prediction-card">
+                        <h3>Estimated Budget</h3>
+                        <div class="budget-amount" id="predictedBudget">$0</div>
+                        <p class="budget-note">Predicted based on destination cost data</p>
+                    </div>
+                    <div class="expense-breakdown" id="expenseBreakdown">
+                        <!-- Breakdown shown here -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======= UTILITIES SECTION ======= -->
+        <section id="utilities" class="section">
+            <div class="section-header">
+                <h2 class="section-title">Travel Utilities</h2>
+                <p class="section-subtitle">Maps, navigation and currency conversion for the smart traveller</p>
+            </div>
+            <div class="utilities-grid">
+                <!-- Map Navigation -->
+                <div class="utility-card">
+                    <h3>🗺️ Map &amp; Navigation</h3>
+                    <div class="map-container">
+                        <div id="map" style="height: 400px; border-radius: 12px;"></div>
+                    </div>
+                    <div class="map-controls" style="display:flex;gap:10px;margin-top:12px;flex-wrap:wrap;">
+                        <input type="text" id="mapSearch" class="form-control" placeholder="Search any location..." style="flex:1;min-width:180px;">
+                        <button class="btn btn-mmt" id="mapSearchBtn" onclick="searchLocation()" style="white-space:nowrap;">🔍 Search</button>
+                        <button class="btn btn-outline" id="getDirections" style="white-space:nowrap;">🧭 Get Directions</button>
+                    </div>
+                    <div id="directions" class="directions-panel"></div>
+                </div>
+
+                <!-- Currency Converter -->
+                <div class="utility-card">
+                    <h3>💱 Currency Converter</h3>
+                    <div class="currency-form">
+                        <div class="form-group">
+                            <label for="fromCurrency">From</label>
+                            <select id="fromCurrency" class="form-control">
+                                <option value="USD">🇺🇸 USD — US Dollar</option>
+                                <option value="EUR">🇪🇺 EUR — Euro</option>
+                                <option value="GBP">🇬🇧 GBP — British Pound</option>
+                                <option value="INR">🇮🇳 INR — Indian Rupee</option>
+                                <option value="JPY">🇯🇵 JPY — Japanese Yen</option>
+                                <option value="AUD">🇦🇺 AUD — Australian Dollar</option>
+                                <option value="CAD">🇨🇦 CAD — Canadian Dollar</option>
+                                <option value="AED">🇦🇪 AED — UAE Dirham</option>
+                                <option value="SGD">🇸🇬 SGD — Singapore Dollar</option>
+                                <option value="THB">🇹🇭 THB — Thai Baht</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="amount">Amount</label>
+                            <input type="number" id="amount" class="form-control" value="100" min="0" step="0.01">
+                        </div>
+                        <div class="form-group">
+                            <label for="toCurrency">To</label>
+                            <select id="toCurrency" class="form-control">
+                                <option value="INR">🇮🇳 INR — Indian Rupee</option>
+                                <option value="EUR">🇪🇺 EUR — Euro</option>
+                                <option value="USD">🇺🇸 USD — US Dollar</option>
+                                <option value="GBP">🇬🇧 GBP — British Pound</option>
+                                <option value="JPY">🇯🇵 JPY — Japanese Yen</option>
+                                <option value="AUD">🇦🇺 AUD — Australian Dollar</option>
+                                <option value="CAD">🇨🇦 CAD — Canadian Dollar</option>
+                                <option value="AED">🇦🇪 AED — UAE Dirham</option>
+                                <option value="SGD">🇸🇬 SGD — Singapore Dollar</option>
+                                <option value="THB">🇹🇭 THB — Thai Baht</option>
+                            </select>
+                        </div>
+                        <button class="btn btn-mmt btn-block" id="convertBtn">Convert</button>
+                        <div class="conversion-result" id="conversionResult"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ======= MODALS ======= -->
+
+    <!-- Login Modal -->
+    <div class="modal" id="loginModal">
+        <div class="modal-content">
+            <button class="modal-close" id="closeLogin">&times;</button>
+            <div class="modal-logo">🛫</div>
+            <h2>Welcome Back</h2>
+            <p class="modal-sub">Sign in to save bookings and write reviews</p>
+            <form id="loginForm">
+                <div class="form-group">
+                    <label for="loginEmail">Email</label>
+                    <input type="email" id="loginEmail" class="form-control" placeholder="you@example.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="loginPassword">Password</label>
+                    <input type="password" id="loginPassword" class="form-control" placeholder="••••••••" required>
+                </div>
+                <div class="form-error" id="loginError"></div>
+                <button type="submit" class="btn btn-mmt btn-block">Login</button>
+            </form>
+            <p class="form-footer">Don't have an account? <a href="#" id="switchToRegister">Sign up</a></p>
+        </div>
+    </div>
+
+    <!-- Register Modal -->
+    <div class="modal" id="registerModal">
+        <div class="modal-content">
+            <button class="modal-close" id="closeRegister">&times;</button>
+            <div class="modal-logo">✈️</div>
+            <h2>Create Account</h2>
+            <p class="modal-sub">Join Smart Tour to save your travel plans</p>
+            <form id="registerForm">
+                <div class="form-group">
+                    <label for="registerName">Full Name</label>
+                    <input type="text" id="registerName" class="form-control" placeholder="Your name" required>
+                </div>
+                <div class="form-group">
+                    <label for="registerEmail">Email</label>
+                    <input type="email" id="registerEmail" class="form-control" placeholder="you@example.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="registerPassword">Password</label>
+                    <input type="password" id="registerPassword" class="form-control" placeholder="Min 8 chars, letters + numbers" required>
+                    <small class="form-hint">At least 8 characters with numbers and letters</small>
+                </div>
+                <div class="form-group">
+                    <label for="registerConfirmPassword">Confirm Password</label>
+                    <input type="password" id="registerConfirmPassword" class="form-control" placeholder="••••••••" required>
+                </div>
+                <div class="form-error" id="registerError"></div>
+                <button type="submit" class="btn btn-mmt btn-block">Create Account</button>
+            </form>
+            <p class="form-footer">Already have an account? <a href="#" id="switchToLogin">Login</a></p>
+        </div>
+    </div>
+
+    <!-- Destination Detail Modal -->
+    <div class="modal" id="destinationModal">
+        <div class="modal-content modal-large">
+            <button class="modal-close" id="closeDestination">&times;</button>
+            <div id="destinationDetail">
+                <!-- Detail content loaded dynamically -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Hotel Detail Modal -->
+    <div class="modal" id="hotelModal">
+        <div class="modal-content modal-large">
+            <button class="modal-close" id="closeHotel">&times;</button>
+            <div id="hotelDetail">
+                <!-- Detail content loaded dynamically -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Generic Info Modal -->
+    <div class="modal" id="infoModal">
+        <div class="modal-content modal-large">
+            <button class="modal-close" id="closeInfo">&times;</button>
+            <div id="infoContent">
+                <!-- Dynamic content -->
+            </div>
+        </div>
+    </div>
+
+    <!-- ======= FOOTER ======= -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <div class="footer-brand">
+                    <span class="brand-text footer-brand-text">Smart<span class="brand-accent">Tour</span></span>
+                </div>
+                <p style="color: var(--text-muted); margin-top: 12px; font-size: 14px; line-height: 1.7;">
+                    Your intelligent travel companion for unforgettable journeys. Inspired by the best in travel tech.
+                </p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#destinations">Destinations</a></li>
+                    <li><a href="#hotels">Hotels</a></li>
+                    <li><a href="#budget">Budget Planner</a></li>
+                    <li><a href="#home-sim">SIM near Airport</a></li>
+                    <li><a href="#utilities">Utilities</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <p style="color: var(--text-muted); font-size:14px;">Email: info@smarttour.com</p>
+                <p style="color: var(--text-muted); font-size:14px;">Phone: +91 98765 43210</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Smart Tour Management. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- SCRIPTS — in dependency order -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+    <!-- Core Layer -->
+    <script src="core/state.js"></script>
+    <script src="core/app.js"></script>
+
+    <!-- Services Layer -->
+    <script src="services/storage.js"></script>
+    <script src="services/api.js"></script>
+
+    <!-- Utils Layer -->
+    <script src="utils/helpers.js"></script>
+    <script src="utils/validators.js"></script>
+
+    <!-- Modules -->
+    <script src="modules/user-management/auth.js"></script>
+    <script src="modules/place-exploration/destinations.js"></script>
+    <script src="modules/place-exploration/search.js"></script>
+    <script src="modules/hotel-shop/hotels.js"></script>
+    <script src="modules/hotel-shop/reviews.js"></script>
+    <script src="modules/hotel-shop/shops.js"></script>
+    <script src="modules/route-guidance/maps.js"></script>
+    <script src="modules/travel/airport-sim.js"></script>
+    <script src="modules/budget-planning/calculator.js"></script>
+    <script src="modules/trip-generator/recommendations.js"></script>
+    <script src="modules/trip-generator/planner.js"></script>
+    <script src="modules/currency/converter.js"></script>
+</body>
+
+</html>

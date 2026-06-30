@@ -1,0 +1,1902 @@
+[
+  {
+    "id": "dest-eur-001",
+    "name": "Paris",
+    "location": "France",
+    "region": "Europe",
+    "category": "city",
+    "description": "The City of Light captivates with iconic landmarks, world-class museums, and romantic atmosphere.",
+    "highlights": [
+      "Eiffel Tower",
+      "Louvre Museum",
+      "Notre-Dame",
+      "Champs-Élysées"
+    ],
+    "image": "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=800",
+    "bestTime": "April to June, September to October",
+    "avgCost": 2200,
+    "rating": 4.8,
+    "reviews": 1245
+  },
+  {
+    "id": "dest-eur-002",
+    "name": "Rome",
+    "location": "Italy",
+    "region": "Europe",
+    "category": "cultural",
+    "description": "The Eternal City blends ancient history with modern Italian culture and exceptional cuisine.",
+    "highlights": [
+      "Colosseum",
+      "Vatican City",
+      "Trevi Fountain",
+      "Roman Forum"
+    ],
+    "image": "https://images.unsplash.com/photo-1552832230-c0197dd311b5?w=800",
+    "bestTime": "April to June, September to October",
+    "avgCost": 1900,
+    "rating": 4.9,
+    "reviews": 2103
+  },
+  {
+    "id": "dest-eur-003",
+    "name": "Venice",
+    "location": "Italy",
+    "region": "Europe",
+    "category": "cultural",
+    "description": "Float through enchanting canals in this unique city built on water with Renaissance architecture.",
+    "highlights": [
+      "Grand Canal",
+      "St. Mark's Basilica",
+      "Rialto Bridge",
+      "Gondola rides"
+    ],
+    "image": "https://images.unsplash.com/photo-1514890547357-a9ee288728e0?w=800",
+    "bestTime": "April to June, September to November",
+    "avgCost": 2100,
+    "rating": 4.7,
+    "reviews": 876
+  },
+  {
+    "id": "dest-eur-004",
+    "name": "Florence",
+    "location": "Italy",
+    "region": "Europe",
+    "category": "cultural",
+    "description": "Birthplace of the Renaissance filled with masterpieces of art and architecture.",
+    "highlights": [
+      "Uffizi Gallery",
+      "Duomo",
+      "Ponte Vecchio",
+      "Michelangelo's David"
+    ],
+    "image": "https://images.unsplash.com/photo-1541462608143-67571c6738dd?w=800",
+    "bestTime": "April to June, September to October",
+    "avgCost": 1800,
+    "rating": 4.8,
+    "reviews": 654
+  },
+  {
+    "id": "dest-eur-005",
+    "name": "London",
+    "location": "United Kingdom",
+    "region": "Europe",
+    "category": "city",
+    "description": "A global metropolis blending royal heritage, cutting-edge culture, and diverse neighborhoods.",
+    "highlights": [
+      "Big Ben",
+      "Tower Bridge",
+      "British Museum",
+      "Buckingham Palace"
+    ],
+    "image": "https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?w=800",
+    "bestTime": "May to September",
+    "avgCost": 2400,
+    "rating": 4.7,
+    "reviews": 1567
+  },
+  {
+    "id": "dest-eur-006",
+    "name": "Barcelona",
+    "location": "Spain",
+    "region": "Europe",
+    "category": "city",
+    "description": "Gaudí's architectural wonders meet Mediterranean beaches in this vibrant Catalan capital.",
+    "highlights": [
+      "Sagrada Familia",
+      "Park Güell",
+      "La Rambla",
+      "Gothic Quarter"
+    ],
+    "image": "https://images.unsplash.com/photo-1583422409516-2895a77efded?w=800",
+    "bestTime": "May to June, September to October",
+    "avgCost": 1700,
+    "rating": 4.8,
+    "reviews": 1234
+  },
+  {
+    "id": "dest-eur-007",
+    "name": "Madrid",
+    "location": "Spain",
+    "region": "Europe",
+    "category": "city",
+    "description": "Spain's capital dazzles with world-class art museums, lively plazas, and tapas culture.",
+    "highlights": [
+      "Prado Museum",
+      "Royal Palace",
+      "Retiro Park",
+      "Plaza Mayor"
+    ],
+    "image": "https://images.unsplash.com/photo-1539037116277-4db20889f2d4?w=800",
+    "bestTime": "March to May, September to November",
+    "avgCost": 1600,
+    "rating": 4.6,
+    "reviews": 892
+  },
+  {
+    "id": "dest-eur-008",
+    "name": "Amsterdam",
+    "location": "Netherlands",
+    "region": "Europe",
+    "category": "city",
+    "description": "Picturesque canals, historic architecture, and a liberal atmosphere define this Dutch gem.",
+    "highlights": [
+      "Canal cruises",
+      "Anne Frank House",
+      "Van Gogh Museum",
+      "Tulip fields"
+    ],
+    "image": "https://images.unsplash.com/photo-1534351590666-13e3e96b5017?w=800",
+    "bestTime": "April to May, September to November",
+    "avgCost": 2000,
+    "rating": 4.7,
+    "reviews": 1045
+  },
+  {
+    "id": "dest-eur-009",
+    "name": "Prague",
+    "location": "Czech Republic",
+    "region": "Europe",
+    "category": "city",
+    "description": "A fairy-tale city of Gothic spires, medieval squares, and charming cobblestone streets.",
+    "highlights": [
+      "Charles Bridge",
+      "Prague Castle",
+      "Old Town Square",
+      "Astronomical Clock"
+    ],
+    "image": "https://images.unsplash.com/photo-1541849546-216549ae216d?w=800",
+    "bestTime": "April to June, September to October",
+    "avgCost": 1300,
+    "rating": 4.8,
+    "reviews": 967
+  },
+  {
+    "id": "dest-eur-010",
+    "name": "Vienna",
+    "location": "Austria",
+    "region": "Europe",
+    "category": "cultural",
+    "description": "Imperial grandeur, classical music heritage, and elegant coffee house culture.",
+    "highlights": [
+      "Schönbrunn Palace",
+      "Vienna Opera",
+      "St. Stephen's Cathedral",
+      "Belvedere Palace"
+    ],
+    "image": "https://images.unsplash.com/photo-1516550893923-42d28e5677af?w=800",
+    "bestTime": "April to May, September to October",
+    "avgCost": 1800,
+    "rating": 4.7,
+    "reviews": 723
+  },
+  {
+    "id": "dest-eur-011",
+    "name": "Budapest",
+    "location": "Hungary",
+    "region": "Europe",
+    "category": "city",
+    "description": "The Pearl of the Danube offers thermal baths, stunning architecture, and vibrant ruin bars.",
+    "highlights": [
+      "Parliament Building",
+      "Thermal baths",
+      "Chain Bridge",
+      "Buda Castle"
+    ],
+    "image": "https://images.unsplash.com/photo-1541799208-04f8bb06f52e?w=800",
+    "bestTime": "April to May, September to October",
+    "avgCost": 1100,
+    "rating": 4.6,
+    "reviews": 834
+  },
+  {
+    "id": "dest-eur-012",
+    "name": "Berlin",
+    "location": "Germany",
+    "region": "Europe",
+    "category": "city",
+    "description": "A city of history, cutting-edge art, nightlife, and multicultural neighborhoods.",
+    "highlights": [
+      "Brandenburg Gate",
+      "Berlin Wall",
+      "Museum Island",
+      "Reichstag"
+    ],
+    "image": "https://images.unsplash.com/photo-1560969184-10fe8719e047?w=800",
+    "bestTime": "May to September",
+    "avgCost": 1600,
+    "rating": 4.5,
+    "reviews": 1123
+  },
+  {
+    "id": "dest-eur-013",
+    "name": "Munich",
+    "location": "Germany",
+    "region": "Europe",
+    "category": "city",
+    "description": "Bavarian traditions, beer gardens, and proximity to alpine landscapes.",
+    "highlights": [
+      "Marienplatz",
+      "Oktoberfest",
+      "English Garden",
+      "Nymphenburg Palace"
+    ],
+    "image": "https://images.unsplash.com/photo-1595867818082-083862f3d630?w=800",
+    "bestTime": "May to September",
+    "avgCost": 1700,
+    "rating": 4.6,
+    "reviews": 745
+  },
+  {
+    "id": "dest-eur-014",
+    "name": "Zurich",
+    "location": "Switzerland",
+    "region": "Europe",
+    "category": "city",
+    "description": "Switzerland's financial capital with pristine lakefront, luxury shopping, and Old Town charm.",
+    "highlights": [
+      "Lake Zurich",
+      "Old Town",
+      "Bahnhofstrasse",
+      "Swiss National Museum"
+    ],
+    "image": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800",
+    "bestTime": "June to August",
+    "avgCost": 2800,
+    "rating": 4.7,
+    "reviews": 567
+  },
+  {
+    "id": "dest-eur-015",
+    "name": "Lucerne",
+    "location": "Switzerland",
+    "region": "Europe",
+    "category": "mountain",
+    "description": "Picturesque Swiss town with lake views, mountains, and charming medieval architecture.",
+    "highlights": [
+      "Chapel Bridge",
+      "Lake Lucerne",
+      "Mount Pilatus",
+      "Lion Monument"
+    ],
+    "image": "https://images.unsplash.com/photo-1527004013197-933c4bb611b3?w=800",
+    "bestTime": "May to September",
+    "avgCost": 2500,
+    "rating": 4.8,
+    "reviews": 612
+  },
+  {
+    "id": "dest-eur-016",
+    "name": "Santorini",
+    "location": "Greece",
+    "region": "Europe",
+    "category": "beach",
+    "description": "Iconic white-washed buildings and blue-domed churches perched on dramatic cliffs.",
+    "highlights": [
+      "Sunset in Oia",
+      "Blue-domed churches",
+      "Volcanic beaches",
+      "Wine tasting"
+    ],
+    "image": "https://images.unsplash.com/photo-1613395877344-13d4a8e0d49e?w=800",
+    "bestTime": "April to November",
+    "avgCost": 1500,
+    "rating": 4.9,
+    "reviews": 1456
+  },
+  {
+    "id": "dest-eur-017",
+    "name": "Athens",
+    "location": "Greece",
+    "region": "Europe",
+    "category": "cultural",
+    "description": "Cradle of Western civilization with ancient ruins and modern Greek culture.",
+    "highlights": [
+      "Acropolis",
+      "Parthenon",
+      "Ancient Agora",
+      "Plaka neighborhood"
+    ],
+    "image": "https://images.unsplash.com/photo-1555993539-1732b0258235?w=800",
+    "bestTime": "April to June, September to October",
+    "avgCost": 1400,
+    "rating": 4.6,
+    "reviews": 923
+  },
+  {
+    "id": "dest-eur-018",
+    "name": "Istanbul",
+    "location": "Turkey",
+    "region": "Europe",
+    "category": "cultural",
+    "description": "Where East meets West, bridging continents with Ottoman splendor and bazaars.",
+    "highlights": [
+      "Hagia Sophia",
+      "Blue Mosque",
+      "Grand Bazaar",
+      "Bosphorus cruise"
+    ],
+    "image": "https://images.unsplash.com/photo-1524231757912-21f4fe3a7200?w=800",
+    "bestTime": "March to May, September to November",
+    "avgCost": 1200,
+    "rating": 4.7,
+    "reviews": 1278
+  },
+  {
+    "id": "dest-eur-019",
+    "name": "Cappadocia",
+    "location": "Turkey",
+    "region": "Europe",
+    "category": "adventure",
+    "description": "Surreal landscape of fairy chimneys and hot air balloon rides at sunrise.",
+    "highlights": [
+      "Hot air balloons",
+      "Underground cities",
+      "Fairy chimneys",
+      "Cave hotels"
+    ],
+    "image": "https://images.unsplash.com/photo-1608137639205-acd8b6d55f53?w=800",
+    "bestTime": "April to June, September to November",
+    "avgCost": 1100,
+    "rating": 4.9,
+    "reviews": 834
+  },
+  {
+    "id": "dest-eur-020",
+    "name": "Nice",
+    "location": "France",
+    "region": "Europe",
+    "category": "beach",
+    "description": "French Riviera elegance with azure waters, pebble beaches, and Mediterranean charm.",
+    "highlights": [
+      "Promenade des Anglais",
+      "Old Town",
+      "Castle Hill",
+      "Beach clubs"
+    ],
+    "image": "https://images.unsplash.com/photo-1516395551314-8e7815d50a2e?w=800",
+    "bestTime": "May to September",
+    "avgCost": 1900,
+    "rating": 4.6,
+    "reviews": 678
+  },
+  {
+    "id": "dest-asia-001",
+    "name": "Bangkok",
+    "location": "Thailand",
+    "region": "Asia",
+    "category": "city",
+    "description": "Vibrant capital with ornate temples, bustling markets, and legendary street food.",
+    "highlights": [
+      "Grand Palace",
+      "Wat Pho",
+      "Floating markets",
+      "Street food tours"
+    ],
+    "image": "https://images.unsplash.com/photo-1563492065599-3520f775eeed?w=800",
+    "bestTime": "November to February",
+    "avgCost": 900,
+    "rating": 4.7,
+    "reviews": 1534
+  },
+  {
+    "id": "dest-asia-002",
+    "name": "Phuket",
+    "location": "Thailand",
+    "region": "Asia",
+    "category": "beach",
+    "description": "Thailand's largest island with pristine beaches, water sports, and vibrant nightlife.",
+    "highlights": [
+      "Patong Beach",
+      "Phi Phi Islands",
+      "Big Buddha",
+      "Island hopping"
+    ],
+    "image": "https://images.unsplash.com/photo-1589394815804-964ed0be2eb5?w=800",
+    "bestTime": "November to April",
+    "avgCost": 1000,
+    "rating": 4.6,
+    "reviews": 1245
+  },
+  {
+    "id": "dest-asia-003",
+    "name": "Pattaya",
+    "location": "Thailand",
+    "region": "Asia",
+    "category": "beach",
+    "description": "Beachside city known for water activities, entertainment, and nearby islands.",
+    "highlights": [
+      "Walking Street",
+      "Coral Island",
+      "Sanctuary of Truth",
+      "Water sports"
+    ],
+    "image": "https://images.unsplash.com/photo-1598970434795-0c54fe7c0648?w=800",
+    "bestTime": "November to February",
+    "avgCost": 800,
+    "rating": 4.3,
+    "reviews": 892
+  },
+  {
+    "id": "dest-asia-004",
+    "name": "Singapore",
+    "location": "Singapore",
+    "region": "Asia",
+    "category": "city",
+    "description": "Futuristic city-state blending diverse cultures with impeccable cleanliness and innovation.",
+    "highlights": [
+      "Marina Bay Sands",
+      "Gardens by the Bay",
+      "Hawker centers",
+      "Sentosa Island"
+    ],
+    "image": "https://images.unsplash.com/photo-1525625293386-3f8f99389edd?w=800",
+    "bestTime": "February to April",
+    "avgCost": 2000,
+    "rating": 4.8,
+    "reviews": 1689
+  },
+  {
+    "id": "dest-asia-005",
+    "name": "Kuala Lumpur",
+    "location": "Malaysia",
+    "region": "Asia",
+    "category": "city",
+    "description": "Malaysia's modern capital with iconic Petronas Towers and multicultural heritage.",
+    "highlights": [
+      "Petronas Towers",
+      "Batu Caves",
+      "Central Market",
+      "Street food"
+    ],
+    "image": "https://images.unsplash.com/photo-1596422846543-75c6fc197f07?w=800",
+    "bestTime": "May to July, December to February",
+    "avgCost": 850,
+    "rating": 4.5,
+    "reviews": 923
+  },
+  {
+    "id": "dest-asia-006",
+    "name": "Bali",
+    "location": "Indonesia",
+    "region": "Asia",
+    "category": "beach",
+    "description": "Indonesian paradise with rice terraces, temples, surf beaches, and yoga retreats.",
+    "highlights": [
+      "Ubud rice terraces",
+      "Tanah Lot",
+      "Beaches",
+      "Balinese culture"
+    ],
+    "image": "https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=800",
+    "bestTime": "April to October",
+    "avgCost": 1200,
+    "rating": 4.8,
+    "reviews": 2134
+  },
+  {
+    "id": "dest-asia-007",
+    "name": "Jakarta",
+    "location": "Indonesia",
+    "region": "Asia",
+    "category": "city",
+    "description": "Indonesia's bustling capital with modern skyscrapers and colonial architecture.",
+    "highlights": [
+      "National Monument",
+      "Old Town",
+      "Shopping malls",
+      "Street food"
+    ],
+    "image": "https://images.unsplash.com/photo-1555899434-94d1526a7346?w=800",
+    "bestTime": "May to September",
+    "avgCost": 700,
+    "rating": 4.2,
+    "reviews": 567
+  },
+  {
+    "id": "dest-asia-008",
+    "name": "Tokyo",
+    "location": "Japan",
+    "region": "Asia",
+    "category": "city",
+    "description": "Japan's capital seamlessly blends ultra-modern technology with ancient traditions.",
+    "highlights": [
+      "Shibuya Crossing",
+      "Senso-ji Temple",
+      "Cherry blossoms",
+      "Robot restaurants"
+    ],
+    "image": "https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=800",
+    "bestTime": "March to May, September to November",
+    "avgCost": 2000,
+    "rating": 4.9,
+    "reviews": 2456
+  },
+  {
+    "id": "dest-asia-009",
+    "name": "Kyoto",
+    "location": "Japan",
+    "region": "Asia",
+    "category": "cultural",
+    "description": "Ancient imperial capital with temples, gardens, geisha districts, and traditional crafts.",
+    "highlights": [
+      "Fushimi Inari",
+      "Bamboo forest",
+      "Golden Pavilion",
+      "Geisha districts"
+    ],
+    "image": "https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?w=800",
+    "bestTime": "March to May, October to November",
+    "avgCost": 1800,
+    "rating": 4.9,
+    "reviews": 1876
+  },
+  {
+    "id": "dest-asia-010",
+    "name": "Osaka",
+    "location": "Japan",
+    "region": "Asia",
+    "category": "city",
+    "description": "Japan's kitchen with incredible street food, modern architecture, and friendly locals.",
+    "highlights": [
+      "Osaka Castle",
+      "Dotonbori",
+      "Street food",
+      "Universal Studios"
+    ],
+    "image": "https://images.unsplash.com/photo-1590559899731-a382839e5549?w=800",
+    "bestTime": "March to May, September to November",
+    "avgCost": 1700,
+    "rating": 4.7,
+    "reviews": 1234
+  },
+  {
+    "id": "dest-asia-011",
+    "name": "Seoul",
+    "location": "South Korea",
+    "region": "Asia",
+    "category": "city",
+    "description": "K-pop capital blending royal palaces, high-tech districts, and trendy neighborhoods.",
+    "highlights": [
+      "Gyeongbokgung Palace",
+      "N Seoul Tower",
+      "Gangnam",
+      "Street markets"
+    ],
+    "image": "https://images.unsplash.com/photo-1538485399081-7191377e8241?w=800",
+    "bestTime": "March to May, September to November",
+    "avgCost": 1500,
+    "rating": 4.7,
+    "reviews": 1456
+  },
+  {
+    "id": "dest-asia-012",
+    "name": "Beijing",
+    "location": "China",
+    "region": "Asia",
+    "category": "cultural",
+    "description": "China's capital with imperial history, the Great Wall, and modern transformation.",
+    "highlights": [
+      "Great Wall",
+      "Forbidden City",
+      "Temple of Heaven",
+      "Tiananmen Square"
+    ],
+    "image": "https://images.unsplash.com/photo-1508804185872-d7badad00f7d?w=800",
+    "bestTime": "April to May, September to October",
+    "avgCost": 1400,
+    "rating": 4.6,
+    "reviews": 1567
+  },
+  {
+    "id": "dest-asia-013",
+    "name": "Shanghai",
+    "location": "China",
+    "region": "Asia",
+    "category": "city",
+    "description": "China's most cosmopolitan city with futuristic skyline and historic waterfront.",
+    "highlights": [
+      "The Bund",
+      "Yu Garden",
+      "Oriental Pearl Tower",
+      "French Concession"
+    ],
+    "image": "https://images.unsplash.com/photo-1545893835-abaa50cbe628?w=800",
+    "bestTime": "March to May, September to November",
+    "avgCost": 1500,
+    "rating": 4.7,
+    "reviews": 1389
+  },
+  {
+    "id": "dest-asia-014",
+    "name": "Hong Kong",
+    "location": "China",
+    "region": "Asia",
+    "category": "city",
+    "description": "East-meets-West metropolis with stunning harbor, dim sum, and vibrant energy.",
+    "highlights": [
+      "Victoria Peak",
+      "Dim sum",
+      "Star Ferry",
+      "Night markets"
+    ],
+    "image": "https://images.unsplash.com/photo-1519677100203-a0e668c92439?w=800",
+    "bestTime": "October to December",
+    "avgCost": 2000,
+    "rating": 4.7,
+    "reviews": 1678
+  },
+  {
+    "id": "dest-asia-015",
+    "name": "Dubai",
+    "location": "UAE",
+    "region": "Asia",
+    "category": "city",
+    "description": "Ultra-modern emirate with world records, luxury shopping, and desert adventures.",
+    "highlights": [
+      "Burj Khalifa",
+      "Dubai Mall",
+      "Desert safari",
+      "Palm Jumeirah"
+    ],
+    "image": "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=800",
+    "bestTime": "November to March",
+    "avgCost": 2200,
+    "rating": 4.8,
+    "reviews": 1923
+  },
+  {
+    "id": "dest-asia-016",
+    "name": "Abu Dhabi",
+    "location": "UAE",
+    "region": "Asia",
+    "category": "city",
+    "description": "UAE's capital with the iconic Sheikh Zayed Mosque and cultural attractions.",
+    "highlights": [
+      "Sheikh Zayed Mosque",
+      "Louvre Abu Dhabi",
+      "Ferrari World",
+      "Corniche"
+    ],
+    "image": "https://images.unsplash.com/photo-1512632578888-169bbbc64f33?w=800",
+    "bestTime": "November to March",
+    "avgCost": 2000,
+    "rating": 4.7,
+    "reviews": 845
+  },
+  {
+    "id": "dest-asia-017",
+    "name": "Doha",
+    "location": "Qatar",
+    "region": "Asia",
+    "category": "city",
+    "description": "Qatar's modern capital with futuristic architecture and traditional souqs.",
+    "highlights": [
+      "Museum of Islamic Art",
+      "Souq Waqif",
+      "Corniche",
+      "The Pearl"
+    ],
+    "image": "https://images.unsplash.com/photo-1539037116277-4db20889f2d4?w=800",
+    "bestTime": "November to April",
+    "avgCost": 1900,
+    "rating": 4.5,
+    "reviews": 623
+  },
+  {
+    "id": "dest-asia-018",
+    "name": "Mecca",
+    "location": "Saudi Arabia",
+    "region": "Asia",
+    "category": "cultural",
+    "description": "Islam's holiest city, destination for the annual Hajj pilgrimage.",
+    "highlights": [
+      "Masjid al-Haram",
+      "Kaaba",
+      "Mount Arafat",
+      "Abraj Al Bait"
+    ],
+    "image": "https://images.unsplash.com/photo-1591604129842-37d9298b737d?w=800",
+    "bestTime": "Year-round (pilgrimage)",
+    "avgCost": 2500,
+    "rating": 4.9,
+    "reviews": 3456
+  },
+  {
+    "id": "dest-asia-019",
+    "name": "Jerusalem",
+    "location": "Israel",
+    "region": "Asia",
+    "category": "cultural",
+    "description": "Sacred city to three major religions with ancient history and spiritual significance.",
+    "highlights": [
+      "Western Wall",
+      "Dome of the Rock",
+      "Church of Holy Sepulchre",
+      "Old City"
+    ],
+    "image": "https://images.unsplash.com/photo-1575552665889-c85f076d58f8?w=800",
+    "bestTime": "March to May, September to November",
+    "avgCost": 1800,
+    "rating": 4.8,
+    "reviews": 1234
+  },
+  {
+    "id": "dest-asia-020",
+    "name": "Colombo",
+    "location": "Sri Lanka",
+    "region": "Asia",
+    "category": "city",
+    "description": "Sri Lanka's commercial capital with colonial architecture and coastal charm.",
+    "highlights": [
+      "Galle Face Green",
+      "Gangaramaya Temple",
+      "Pettah Market",
+      "National Museum"
+    ],
+    "image": "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800",
+    "bestTime": "December to March",
+    "avgCost": 800,
+    "rating": 4.4,
+    "reviews": 567
+  },
+  {
+    "id": "dest-india-001",
+    "name": "Goa",
+    "location": "India",
+    "region": "Asia",
+    "category": "beach",
+    "description": "India's beach paradise with Portuguese heritage, nightlife, and water sports.",
+    "highlights": [
+      "Beach shacks",
+      "Water sports",
+      "Old Goa churches",
+      "Night markets"
+    ],
+    "image": "https://images.unsplash.com/photo-1552465011-b4e21bf6e79a?w=800",
+    "bestTime": "November to February",
+    "avgCost": 600,
+    "rating": 4.6,
+    "reviews": 1567
+  },
+  {
+    "id": "dest-india-002",
+    "name": "Delhi",
+    "location": "India",
+    "region": "Asia",
+    "category": "city",
+    "description": "India's vibrant capital blending Mughal heritage with modern metropolis energy.",
+    "highlights": [
+      "Red Fort",
+      "India Gate",
+      "Qutub Minar",
+      "Chandni Chowk"
+    ],
+    "image": "https://images.unsplash.com/photo-1587474260584-136574528ed5?w=800",
+    "bestTime": "October to March",
+    "avgCost": 500,
+    "rating": 4.5,
+    "reviews": 2134
+  },
+  {
+    "id": "dest-india-003",
+    "name": "Agra",
+    "location": "India",
+    "region": "Asia",
+    "category": "cultural",
+    "description": "Home to the iconic Taj Mahal, the world's most famous monument to love.",
+    "highlights": [
+      "Taj Mahal",
+      "Agra Fort",
+      "Fatehpur Sikri",
+      "Mehtab Bagh"
+    ],
+    "image": "https://images.unsplash.com/photo-1564507592333-c60657eea523?w=800",
+    "bestTime": "October to March",
+    "avgCost": 400,
+    "rating": 4.9,
+    "reviews": 3456
+  },
+  {
+    "id": "dest-india-004",
+    "name": "Jaipur",
+    "location": "India",
+    "region": "Asia",
+    "category": "cultural",
+    "description": "The Pink City with magnificent palaces, forts, and colorful bazaars.",
+    "highlights": [
+      "Amber Fort",
+      "Hawa Mahal",
+      "City Palace",
+      "Jantar Mantar"
+    ],
+    "image": "https://images.unsplash.com/photo-1603262110160-8e771e8c0531?w=800",
+    "bestTime": "November to February",
+    "avgCost": 500,
+    "rating": 4.7,
+    "reviews": 1765
+  },
+  {
+    "id": "dest-india-005",
+    "name": "Udaipur",
+    "location": "India",
+    "region": "Asia",
+    "category": "cultural",
+    "description": "The City of Lakes with romantic palaces, gardens, and royal heritage.",
+    "highlights": [
+      "Lake Pichola",
+      "City Palace",
+      "Jag Mandir",
+      "Monsoon Palace"
+    ],
+    "image": "https://images.unsplash.com/photo-1584274407876-ac99f7fca40d?w=800",
+    "bestTime": "September to March",
+    "avgCost": 550,
+    "rating": 4.8,
+    "reviews": 1234
+  },
+  {
+    "id": "dest-india-006",
+    "name": "Varanasi",
+    "location": "India",
+    "region": "Asia",
+    "category": "cultural",
+    "description": "Ancient spiritual city on the Ganges, heart of Hindu spirituality.",
+    "highlights": [
+      "Ganges ghats",
+      "Boat rides",
+      "Temple ceremonies",
+      "Sarnathhe"
+    ],
+    "image": "https://images.unsplash.com/photo-1561361513-2d000a50f0dc?w=800",
+    "bestTime": "October to March",
+    "avgCost": 350,
+    "rating": 4.6,
+    "reviews": 1456
+  },
+  {
+    "id": "dest-india-007",
+    "name": "Kerala",
+    "location": "India",
+    "region": "Asia",
+    "category": "beach",
+    "description": "God's Own Country with backwaters, houseboats, beaches, and Ayurveda.",
+    "highlights": [
+      "Houseboat stays",
+      "Backwaters",
+      "Beaches",
+      "Ayurvedic spas"
+    ],
+    "image": "https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?w=800",
+    "bestTime": "September to March",
+    "avgCost": 700,
+    "rating": 4.8,
+    "reviews": 1678
+  },
+  {
+    "id": "dest-india-008",
+    "name": "Ooty",
+    "location": "India",
+    "region": "Asia",
+    "category": "mountain",
+    "description": "Queen of Hill Stations with tea gardens, colonial charm, and cool climate.",
+    "highlights": [
+      "Botanical gardens",
+      "Toy train",
+      "Tea estates",
+      "Ooty Lake"
+    ],
+    "image": "https://images.unsplash.com/photo-1605649487212-47bdab064df7?w=800",
+    "bestTime": "April to June, September to November",
+    "avgCost": 450,
+    "rating": 4.5,
+    "reviews": 892
+  },
+  {
+    "id": "dest-india-009",
+    "name": "Manali",
+    "location": "India",
+    "region": "Asia",
+    "category": "mountain",
+    "description": "Himalayan retreat with snow peaks, adventure sports, and apple orchards.",
+    "highlights": [
+      "Rohtang Pass",
+      "Solang Valley",
+      "Old Manali",
+      "Adventure sports"
+    ],
+    "image": "https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?w=800",
+    "bestTime": "March to June, October to February",
+    "avgCost": 600,
+    "rating": 4.7,
+    "reviews": 1234
+  },
+  {
+    "id": "dest-india-010",
+    "name": "Ladakh",
+    "location": "India",
+    "region": "Asia",
+    "category": "adventure",
+    "description": "Land of high passes with dramatic landscapes, monasteries, and adventure.",
+    "highlights": [
+      "Pangong Lake",
+      "Nubra Valley",
+      "Monasteries",
+      "Mountain biking"
+    ],
+    "image": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800",
+    "bestTime": "May to September",
+    "avgCost": 900,
+    "rating": 4.9,
+    "reviews": 1876
+  },
+  {
+    "id": "dest-americas-001",
+    "name": "New York City",
+    "location": "USA",
+    "region": "Americas",
+    "category": "city",
+    "description": "The city that never sleeps with iconic landmarks, world-class culture, and endless energy.",
+    "highlights": [
+      "Statue of Liberty",
+      "Times Square",
+      "Central Park",
+      "Broadway shows"
+    ],
+    "image": "https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?w=800",
+    "bestTime": "April to June, September to November",
+    "avgCost": 2800,
+    "rating": 4.8,
+    "reviews": 3456
+  },
+  {
+    "id": "dest-americas-002",
+    "name": "Los Angeles",
+    "location": "USA",
+    "region": "Americas",
+    "category": "city",
+    "description": "Entertainment capital with Hollywood glamour, beaches, and perfect weather.",
+    "highlights": [
+      "Hollywood",
+      "Santa Monica",
+      "Universal Studios",
+      "Venice Beach"
+    ],
+    "image": "https://images.unsplash.com/photo-1534190239940-9ba8944ea261?w=800",
+    "bestTime": "March to May, September to November",
+    "avgCost": 2500,
+    "rating": 4.6,
+    "reviews": 2134
+  },
+  {
+    "id": "dest-americas-003",
+    "name": "Las Vegas",
+    "location": "USA",
+    "region": "Americas",
+    "category": "city",
+    "description": "Entertainment capital with world-class casinos, shows, and nightlife.",
+    "highlights": [
+      "The Strip",
+      "Casinos",
+      "Shows",
+      "Grand Canyon nearby"
+    ],
+    "image": "https://images.unsplash.com/photo-1605833556294-ea5c7a74f57d?w=800",
+    "bestTime": "March to May, September to November",
+    "avgCost": 2000,
+    "rating": 4.7,
+    "reviews": 1789
+  },
+  {
+    "id": "dest-americas-004",
+    "name": "Orlando",
+    "location": "USA",
+    "region": "Americas",
+    "category": "city",
+    "description": "Theme park capital with Disney World, Universal, and family attractions.",
+    "highlights": [
+      "Disney World",
+      "Universal Studios",
+      "SeaWorld",
+      "Theme parks"
+    ],
+    "image": "https://images.unsplash.com/photo-1545427481-96f41be1fc65?w=800",
+    "bestTime": "March to May",
+    "avgCost": 2200,
+    "rating": 4.8,
+    "reviews": 2456
+  },
+  {
+    "id": "dest-americas-005",
+    "name": "San Francisco",
+    "location": "USA",
+    "region": "Americas",
+    "category": "city",
+    "description": "Hilly city by the bay with Golden Gate Bridge, cable cars, and tech culture.",
+    "highlights": [
+      "Golden Gate Bridge",
+      "Alcatraz",
+      "Cable cars",
+      "Fisherman's Wharf"
+    ],
+    "image": "https://images.unsplash.com/photo-1501594907352-04cda38ebc29?w=800",
+    "bestTime": "September to November",
+    "avgCost": 2600,
+    "rating": 4.7,
+    "reviews": 1876
+  },
+  {
+    "id": "dest-americas-006",
+    "name": "Toronto",
+    "location": "Canada",
+    "region": "Americas",
+    "category": "city",
+    "description": "Canada's largest city with CN Tower, multicultural neighborhoods, and museums.",
+    "highlights": [
+      "CN Tower",
+      "Niagara Falls nearby",
+      "Royal Ontario Museum",
+      "Distillery District"
+    ],
+    "image": "https://images.unsplash.com/photo-1517935706615-2717063c2225?w=800",
+    "bestTime": "April to May, September to October",
+    "avgCost": 1800,
+    "rating": 4.6,
+    "reviews": 1234
+  },
+  {
+    "id": "dest-americas-007",
+    "name": "Vancouver",
+    "location": "Canada",
+    "region": "Americas",
+    "category": "city",
+    "description": "Coastal city between mountains and ocean with outdoor adventures.",
+    "highlights": [
+      "Stanley Park",
+      "Grouse Mountain",
+      "Granville Island",
+      "Capilano Bridge"
+    ],
+    "image": "https://images.unsplash.com/photo-1559511260-66a654ae982a?w=800",
+    "bestTime": "June to August",
+    "avgCost": 2000,
+    "rating": 4.7,
+    "reviews": 1456
+  },
+  {
+    "id": "dest-americas-008",
+    "name": "Cancun",
+    "location": "Mexico",
+    "region": "Americas",
+    "category": "beach",
+    "description": "Caribbean paradise with turquoise waters, Mayan ruins, and all-inclusive resorts.",
+    "highlights": [
+      "White beaches",
+      "Mayan ruins",
+      "Cenotes",
+      "Water sports"
+    ],
+    "image": "https://images.unsplash.com/photo-1568632234168-e146a685a8f3?w=800",
+    "bestTime": "December to April",
+    "avgCost": 1600,
+    "rating": 4.7,
+    "reviews": 2134
+  },
+  {
+    "id": "dest-americas-009",
+    "name": "Mexico City",
+    "location": "Mexico",
+    "region": "Americas",
+    "category": "city",
+    "description": "Vibrant capital with Aztec heritage, colonial architecture, and incredible cuisine.",
+    "highlights": [
+      "Zócalo",
+      "Frida Kahlo Museum",
+      "Teotihuacan",
+      "Street food"
+    ],
+    "image": "https://images.unsplash.com/photo-1518638150340-f706e86654de?w=800",
+    "bestTime": "March to May",
+    "avgCost": 1200,
+    "rating": 4.6,
+    "reviews": 1567
+  },
+  {
+    "id": "dest-americas-010",
+    "name": "Rio de Janeiro",
+    "location": "Brazil",
+    "region": "Americas",
+    "category": "beach",
+    "description": "Marvelous city with Christ the Redeemer, Copacabana beach, and Carnival spirit.",
+    "highlights": [
+      "Christ the Redeemer",
+      "Copacabana",
+      "Sugarloaf Mountain",
+      "Carnival"
+    ],
+    "image": "https://images.unsplash.com/photo-1483729558449-99ef09a8c325?w=800",
+    "bestTime": "December to March",
+    "avgCost": 1400,
+    "rating": 4.8,
+    "reviews": 1876
+  },
+  {
+    "id": "dest-americas-011",
+    "name": "São Paulo",
+    "location": "Brazil",
+    "region": "Americas",
+    "category": "city",
+    "description": "Brazil's economic powerhouse with world-class dining, arts, and nightlife.",
+    "highlights": [
+      "MASP museum",
+      "Ibirapuera Park",
+      "Culinary scene",
+      "Street art"
+    ],
+    "image": "https://images.unsplash.com/photo-1548963670-aaaa8f73a5e3?w=800",
+    "bestTime": "April to November",
+    "avgCost": 1300,
+    "rating": 4.5,
+    "reviews": 1123
+  },
+  {
+    "id": "dest-americas-012",
+    "name": "Buenos Aires",
+    "location": "Argentina",
+    "region": "Americas",
+    "category": "city",
+    "description": "Paris of South America with tango, steakhouses, and European elegance.",
+    "highlights": [
+      "La Boca",
+      "Tango shows",
+      "Recoleta Cemetery",
+      "Steakhouses"
+    ],
+    "image": "https://images.unsplash.com/photo-1589909202802-8f4aadce1849?w=800",
+    "bestTime": "September to November, March to May",
+    "avgCost": 1100,
+    "rating": 4.7,
+    "reviews": 1345
+  },
+  {
+    "id": "dest-americas-013",
+    "name": "Lima",
+    "location": "Peru",
+    "region": "Americas",
+    "category": "city",
+    "description": "Peru's capital with world-renowned gastronomy and coastal cliffs.",
+    "highlights": [
+      "Miraflores",
+      "Historic center",
+      "Gastronomy",
+      "Paragliding"
+    ],
+    "image": "https://images.unsplash.com/photo-1531968455581-f0b1d9f858b1?w=800",
+    "bestTime": "December to April",
+    "avgCost": 1000,
+    "rating": 4.6,
+    "reviews": 923
+  },
+  {
+    "id": "dest-americas-014",
+    "name": "Cusco",
+    "location": "Peru",
+    "region": "Americas",
+    "category": "cultural",
+    "description": "Gateway to Machu Picchu with Inca heritage and colonial charm.",
+    "highlights": [
+      "Machu Picchu",
+      "Sacred Valley",
+      "Inca ruins",
+      "Traditional markets"
+    ],
+    "image": "https://images.unsplash.com/photo-1526392060635-9d6019884377?w=800",
+    "bestTime": "April to October",
+    "avgCost": 1800,
+    "rating": 4.9,
+    "reviews": 2345
+  },
+  {
+    "id": "dest-americas-015",
+    "name": "Santiago",
+    "location": "Chile",
+    "region": "Americas",
+    "category": "city",
+    "description": "Chile's capital with Andean backdrop, wine regions, and modern culture.",
+    "highlights": [
+      "Cerro San Cristóbal",
+      "Wine tours",
+      "Andean views",
+      "Museums"
+    ],
+    "image": "https://images.unsplash.com/photo-1555853308-6a0e4e1a5c5c?w=800",
+    "bestTime": "September to November, March to May",
+    "avgCost": 1200,
+    "rating": 4.5,
+    "reviews": 876
+  },
+  {
+    "id": "dest-africa-001",
+    "name": "Cairo",
+    "location": "Egypt",
+    "region": "Africa",
+    "category": "cultural",
+    "description": "Ancient capital with pyramids, Sphinx, and the Egyptian Museum.",
+    "highlights": [
+      "Pyramids of Giza",
+      "Sphinx",
+      "Egyptian Museum",
+      "Khan el-Khalili"
+    ],
+    "image": "https://images.unsplash.com/photo-1572252009286-268acec5ca0a?w=800",
+    "bestTime": "October to April",
+    "avgCost": 900,
+    "rating": 4.6,
+    "reviews": 1678
+  },
+  {
+    "id": "dest-africa-002",
+    "name": "Giza",
+    "location": "Egypt",
+    "region": "Africa",
+    "category": "cultural",
+    "description": "Home to the iconic Great Pyramids and the Sphinx.",
+    "highlights": [
+      "Great Pyramid",
+      "Sphinx",
+      "Solar Boat Museum",
+      "Light shows"
+    ],
+    "image": "https://images.unsplash.com/photo-1503177119275-0aa32b3a9368?w=800",
+    "bestTime": "October to April",
+    "avgCost": 850,
+    "rating": 4.8,
+    "reviews": 2134
+  },
+  {
+    "id": "dest-africa-003",
+    "name": "Marrakech",
+    "location": "Morocco",
+    "region": "Africa",
+    "category": "cultural",
+    "description": "Sensory overload with vibrant souks, palaces, and Sahara gateway.",
+    "highlights": [
+      "Jemaa el-Fnaa",
+      "Majorelle Garden",
+      "Bahia Palace",
+      "Souks"
+    ],
+    "image": "https://images.unsplash.com/photo-1517821362941-f7f753be1ec8?w=800",
+    "bestTime": "March to May, September to November",
+    "avgCost": 1100,
+    "rating": 4.7,
+    "reviews": 1456
+  },
+  {
+    "id": "dest-africa-004",
+    "name": "Casablanca",
+    "location": "Morocco",
+    "region": "Africa",
+    "category": "city",
+    "description": "Morocco's cosmopolitan hub with Art Deco architecture and Hassan II Mosque.",
+    "highlights": [
+      "Hassan II Mosque",
+      "Corniche",
+      "Old Medina",
+      "Art Deco buildings"
+    ],
+    "image": "https://images.unsplash.com/photo-1597212618440-806262de4f6b?w=800",
+    "bestTime": "April to November",
+    "avgCost": 1000,
+    "rating": 4.4,
+    "reviews": 734
+  },
+  {
+    "id": "dest-africa-005",
+    "name": "Cape Town",
+    "location": "South Africa",
+    "region": "Africa",
+    "category": "city",
+    "description": "Stunning coastal city with Table Mountain, wine lands, and diverse culture.",
+    "highlights": [
+      "Table Mountain",
+      "Cape of Good Hope",
+      "Wine tours",
+      "Robben Island"
+    ],
+    "image": "https://images.unsplash.com/photo-1580060839134-75a5edca2e99?w=800",
+    "bestTime": "September to November, February to April",
+    "avgCost": 1400,
+    "rating": 4.8,
+    "reviews": 1789
+  },
+  {
+    "id": "dest-africa-006",
+    "name": "Johannesburg",
+    "location": "South Africa",
+    "region": "Africa",
+    "category": "city",
+    "description": "South Africa's largest city with gold rush history and Soweto townships.",
+    "highlights": [
+      "Apartheid Museum",
+      "Soweto",
+      "Gold Reef City",
+      "Maboneng"
+    ],
+    "image": "https://images.unsplash.com/photo-1577948000111-9c970dfe3743?w=800",
+    "bestTime": "April to September",
+    "avgCost": 1100,
+    "rating": 4.3,
+    "reviews": 892
+  },
+  {
+    "id": "dest-africa-007",
+    "name": "Nairobi",
+    "location": "Kenya",
+    "region": "Africa",
+    "category": "adventure",
+    "description": "Safari gateway with national parks, wildlife, and Maasai culture.",
+    "highlights": [
+      "Safari tours",
+      "Giraffe Centre",
+      "David Sheldrick Elephant Orphanage",
+      "Maasai Market"
+    ],
+    "image": "https://images.unsplash.com/photo-1568454537842-d933259bb258?w=800",
+    "bestTime": "June to October, January to February",
+    "avgCost": 1300,
+    "rating": 4.6,
+    "reviews": 1123
+  },
+  {
+    "id": "dest-oceania-001",
+    "name": "Sydney",
+    "location": "Australia",
+    "region": "Oceania",
+    "category": "city",
+    "description": "Harbour city with Opera House, beaches, and laid-back coastal lifestyle.",
+    "highlights": [
+      "Opera House",
+      "Harbour Bridge",
+      "Bondi Beach",
+      "Darling Harbour"
+    ],
+    "image": "https://images.unsplash.com/photo-1506973035872-a4ec16b8e8d9?w=800",
+    "bestTime": "September to November, March to May",
+    "avgCost": 2400,
+    "rating": 4.8,
+    "reviews": 2134
+  },
+  {
+    "id": "dest-oceania-002",
+    "name": "Melbourne",
+    "location": "Australia",
+    "region": "Oceania",
+    "category": "city",
+    "description": "Cultural capital with coffee culture, street art, and sports passion.",
+    "highlights": [
+      "Laneways",
+      "Street art",
+      "Great Ocean Road",
+      "Sports events"
+    ],
+    "image": "https://images.unsplash.com/photo-1514395462725-fb4566210144?w=800",
+    "bestTime": "March to May, September to November",
+    "avgCost": 2200,
+    "rating": 4.7,
+    "reviews": 1567
+  },
+  {
+    "id": "dest-oceania-003",
+    "name": "Brisbane",
+    "location": "Australia",
+    "region": "Oceania",
+    "category": "city",
+    "description": "Sunny city with river views, South Bank, and gateway to Gold Coast.",
+    "highlights": [
+      "South Bank",
+      "Lone Pine Koala Sanctuary",
+      "Mount Coot-tha",
+      "River cruises"
+    ],
+    "image": "https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=800",
+    "bestTime": "March to May, September to November",
+    "avgCost": 2000,
+    "rating": 4.5,
+    "reviews": 892
+  },
+  {
+    "id": "dest-oceania-004",
+    "name": "Auckland",
+    "location": "New Zealand",
+    "region": "Oceania",
+    "category": "city",
+    "description": "City of Sails with volcanic harbours, islands, and Polynesian culture.",
+    "highlights": [
+      "Sky Tower",
+      "Waiheke Island",
+      "Harbour cruises",
+      "Maori culture"
+    ],
+    "image": "https://images.unsplash.com/photo-1506672916716-389c33f122ba?w=800",
+    "bestTime": "December to February, March to May",
+    "avgCost": 2100,
+    "rating": 4.7,
+    "reviews": 1234
+  },
+  {
+    "id": "dest-oceania-005",
+    "name": "Queenstown",
+    "location": "New Zealand",
+    "region": "Oceania",
+    "category": "adventure",
+    "description": "Adventure capital with bungee jumping, skiing, and dramatic landscapes.",
+    "highlights": [
+      "Bungee jumping",
+      "Skiing",
+      "Milford Sound",
+      "Lake Wakatipu"
+    ],
+    "image": "https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=800",
+    "bestTime": "December to February, June to August",
+    "avgCost": 2300,
+    "rating": 4.9,
+    "reviews": 1678
+  },
+  {
+    "id": "dest-oceania-006",
+    "name": "Fiji",
+    "location": "Fiji",
+    "region": "Oceania",
+    "category": "beach",
+    "description": "Tropical paradise with crystal waters, coral reefs, and island hospitality.",
+    "highlights": [
+      "Island resorts",
+      "Snorkeling",
+      "Coral reefs",
+      "Kava ceremonies"
+    ],
+    "image": "https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=800",
+    "bestTime": "May to October",
+    "avgCost": 2500,
+    "rating": 4.8,
+    "reviews": 1456
+  },
+  {
+    "id": "dest-extra-001",
+    "name": "Maldives",
+    "location": "Maldives",
+    "region": "Asia",
+    "category": "beach",
+    "description": "Luxury overwater villas, pristine beaches, and world-class diving in the Indian Ocean.",
+    "highlights": [
+      "Overwater bungalows",
+      "Diving",
+      "Private islands",
+      "Marine life"
+    ],
+    "image": "https://images.unsplash.com/photo-1514282401047-d79a71a590e8?w=800",
+    "bestTime": "November to April",
+    "avgCost": 3500,
+    "rating": 4.9,
+    "reviews": 2345
+  },
+  {
+    "id": "dest-extra-002",
+    "name": "Bora Bora",
+    "location": "French Polynesia",
+    "region": "Oceania",
+    "category": "beach",
+    "description": "Ultimate tropical paradise with turquoise lagoons and luxury resorts.",
+    "highlights": [
+      "Overwater bungalows",
+      "Lagoon tours",
+      "Mount Otemanu",
+      "Snorkeling"
+    ],
+    "image": "https://images.unsplash.com/photo-1589197331516-6c0f4bb7d3b7?w=800",
+    "bestTime": "May to October",
+    "avgCost": 4000,
+    "rating": 4.9,
+    "reviews": 1789
+  },
+  {
+    "id": "dest-extra-003",
+    "name": "Hawaii",
+    "location": "USA",
+    "region": "Americas",
+    "category": "beach",
+    "description": "Volcanic islands with diverse landscapes, surf culture, and aloha spirit.",
+    "highlights": [
+      "Volcanoes",
+      "Surfing",
+      "Luaus",
+      "Pearl Harbor"
+    ],
+    "image": "https://images.unsplash.com/photo-1542259009477-d625272157b7?w=800",
+    "bestTime": "April to May, September to November",
+    "avgCost": 2800,
+    "rating": 4.8,
+    "reviews": 2567
+  },
+  {
+    "id": "dest-extra-004",
+    "name": "Reykjavik",
+    "location": "Iceland",
+    "region": "Europe",
+    "category": "adventure",
+    "description": "Land of fire and ice capital with geothermal pools and northern lights.",
+    "highlights": [
+      "Northern lights",
+      "Blue Lagoon",
+      "Golden Circle",
+      "Geothermal pools"
+    ],
+    "image": "https://images.unsplash.com/photo-1504893524553-b855bce32c67?w=800",
+    "bestTime": "May to September, December to March",
+    "avgCost": 2200,
+    "rating": 4.9,
+    "reviews": 1456
+  },
+  {
+    "id": "dest-extra-005",
+    "name": "Edinburgh",
+    "location": "Scotland",
+    "region": "Europe",
+    "category": "cultural",
+    "description": "Medieval and Georgian architecture with castle, festivals, and whisky.",
+    "highlights": [
+      "Edinburgh Castle",
+      "Royal Mile",
+      "Arthur's Seat",
+      "Scotch whisky"
+    ],
+    "image": "https://images.unsplash.com/photo-1555264082-1c63092c14c6?w=800",
+    "bestTime": "May to September",
+    "avgCost": 1700,
+    "rating": 4.7,
+    "reviews": 1234
+  },
+  {
+    "id": "dest-extra-006",
+    "name": "Dublin",
+    "location": "Ireland",
+    "region": "Europe",
+    "category": "city",
+    "description": "Irish capital with literary heritage, pubs, and Georgian architecture.",
+    "highlights": [
+      "Guinness Storehouse",
+      "Temple Bar",
+      "Trinity College",
+      "Irish pubs"
+    ],
+    "image": "https://images.unsplash.com/photo-1549918864-48ac978761a4?w=800",
+    "bestTime": "April to May, September to October",
+    "avgCost": 1800,
+    "rating": 4.6,
+    "reviews": 1123
+  },
+  {
+    "id": "dest-extra-007",
+    "name": "Stockholm",
+    "location": "Sweden",
+    "region": "Europe",
+    "category": "city",
+    "description": "Scandinavian capital spread across 14 islands with museums and design.",
+    "highlights": [
+      "Gamla Stan",
+      "Vasa Museum",
+      "ABBA Museum",
+      "Swedish design"
+    ],
+    "image": "https://images.unsplash.com/photo-1509356843151-3e7d96241e11?w=800",
+    "bestTime": "May to September",
+    "avgCost": 2100,
+    "rating": 4.7,
+    "reviews": 892
+  },
+  {
+    "id": "dest-extra-008",
+    "name": "Oslo",
+    "location": "Norway",
+    "region": "Europe",
+    "category": "city",
+    "description": "Norwegian capital with fjords, Vikings history, and modern architecture.",
+    "highlights": [
+      "Vigeland Park",
+      "Opera House",
+      "Viking Ship Museum",
+      "Fjord cruises"
+    ],
+    "image": "https://images.unsplash.com/photo-1516912851423-c97e4f348a57?w=800",
+    "bestTime": "May to September",
+    "avgCost": 2400,
+    "rating": 4.6,
+    "reviews": 734
+  },
+  {
+    "id": "dest-extra-009",
+    "name": "Helsinki",
+    "location": "Finland",
+    "region": "Europe",
+    "category": "city",
+    "description": "Nordic design capital with islands, saunas, and modernist architecture.",
+    "highlights": [
+      "Senate Square",
+      "Suomenlinna",
+      "Design district",
+      "Saunas"
+    ],
+    "image": "https://images.unsplash.com/photo-1584380931214-dbb5b72e4321?w=800",
+    "bestTime": "May to September",
+    "avgCost": 2000,
+    "rating": 4.5,
+    "reviews": 623
+  },
+  {
+    "id": "dest-extra-010",
+    "name": "Tallinn",
+    "location": "Estonia",
+    "region": "Europe",
+    "category": "cultural",
+    "description": "Medieval Old Town with cobblestone streets and digital innovation.",
+    "highlights": [
+      "Old Town",
+      "Toompea Castle",
+      "Alexander Nevsky Cathedral",
+      "Medieval architecture"
+    ],
+    "image": "https://images.unsplash.com/photo-1513581166391-887a96ddeafd?w=800",
+    "bestTime": "May to September",
+    "avgCost": 1200,
+    "rating": 4.6,
+    "reviews": 567
+  },
+  {
+    "id": "dest-extra-011",
+    "name": "Zermatt",
+    "location": "Switzerland",
+    "region": "Europe",
+    "category": "mountain",
+    "description": "Alpine paradise at the foot of the Matterhorn with world-class skiing.",
+    "highlights": [
+      "Matterhorn",
+      "Skiing",
+      "Gornergrat Railway",
+      "Alpine hiking"
+    ],
+    "image": "https://images.unsplash.com/photo-1531366936337-7c912a4589a7?w=800",
+    "bestTime": "December to April, July to September",
+    "avgCost": 3000,
+    "rating": 4.9,
+    "reviews": 789
+  },
+  {
+    "id": "dest-extra-012",
+    "name": "Monaco",
+    "location": "Monaco",
+    "region": "Europe",
+    "category": "city",
+    "description": "Glamorous principality with luxury yachts, casinos, and Grand Prix racing.",
+    "highlights": [
+      "Monte Carlo Casino",
+      "Prince's Palace",
+      "Oceanographic Museum",
+      "Formula 1"
+    ],
+    "image": "https://images.unsplash.com/photo-1559628376-f3fe5f782a2e?w=800",
+    "bestTime": "April to October",
+    "avgCost": 3500,
+    "rating": 4.7,
+    "reviews": 654
+  },
+  {
+    "id": "dest-asia-031",
+    "name": "Macau",
+    "location": "China",
+    "region": "Asia",
+    "category": "city",
+    "description": "Former Portuguese colony blending European heritage with Asian casino culture.",
+    "highlights": [
+      "Casinos",
+      "Ruins of St. Paul's",
+      "Senado Square",
+      "Portuguese cuisine"
+    ],
+    "image": "https://images.unsplash.com/photo-1555690737-8b3d19c35560?w=800",
+    "bestTime": "October to December",
+    "avgCost": 1600,
+    "rating": 4.5,
+    "reviews": 876
+  },
+  {
+    "id": "dest-asia-032",
+    "name": "Hanoi",
+    "location": "Vietnam",
+    "region": "Asia",
+    "category": "city",
+    "description": "Vietnam's capital with ancient pagodas, French colonial architecture, and street food.",
+    "highlights": [
+      "Old Quarter",
+      "Hoan Kiem Lake",
+      "Temple of Literature",
+      "Street food"
+    ],
+    "image": "https://images.unsplash.com/photo-1509023464722-18d996393ca8?w=800",
+    "bestTime": "October to April",
+    "avgCost": 700,
+    "rating": 4.6,
+    "reviews": 1234
+  },
+  {
+    "id": "dest-asia-033",
+    "name": "Ho Chi Minh City",
+    "location": "Vietnam",
+    "region": "Asia",
+    "category": "city",
+    "description": "Vietnam's bustling southern metropolis with French colonial landmarks and markets.",
+    "highlights": [
+      "Notre Dame Cathedral",
+      "Cu Chi Tunnels",
+      "Ben Thanh Market",
+      "Mekong Delta"
+    ],
+    "image": "https://images.unsplash.com/photo-1583417319070-4a69db38a482?w=800",
+    "bestTime": "December to April",
+    "avgCost": 650,
+    "rating": 4.5,
+    "reviews": 1123
+  },
+  {
+    "id": "dest-asia-034",
+    "name": "Siem Reap",
+    "location": "Cambodia",
+    "region": "Asia",
+    "category": "cultural",
+    "description": "Gateway to Angkor Wat temples and ancient Khmer civilization.",
+    "highlights": [
+      "Angkor Wat",
+      "Ta Prohm",
+      "Bayon Temple",
+      "Floating villages"
+    ],
+    "image": "https://images.unsplash.com/photo-1559592560-56f4b5e6bf58?w=800",
+    "bestTime": "November to March",
+    "avgCost": 800,
+    "rating": 4.8,
+    "reviews": 1567
+  },
+  {
+    "id": "dest-asia-035",
+    "name": "Kathmandu",
+    "location": "Nepal",
+    "region": "Asia",
+    "category": "cultural",
+    "description": "Nepal's capital with ancient temples, prayer flags, and Himalayan gateway.",
+    "highlights": [
+      "Durbar Square",
+      "Swayambhunath",
+      "Boudhanath Stupa",
+      "Trekking base"
+    ],
+    "image": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800",
+    "bestTime": "October to November, March to April",
+    "avgCost": 600,
+    "rating": 4.6,
+    "reviews": 892
+  },
+  {
+    "id": "dest-asia-036",
+    "name": "Pokhara",
+    "location": "Nepal",
+    "region": "Asia",
+    "category": "mountain",
+    "description": "Lakeside city with stunning Annapurna views and adventure activities.",
+    "highlights": [
+      "Phewa Lake",
+      "Annapurna views",
+      "Paragliding",
+      "Peace Pagoda"
+    ],
+    "image": "https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=800",
+    "bestTime": "October to November, March to April",
+    "avgCost": 500,
+    "rating": 4.7,
+    "reviews": 734
+  },
+  {
+    "id": "dest-india-011",
+    "name": "Amritsar",
+    "location": "India",
+    "region": "Asia",
+    "category": "cultural",
+    "description": "Sikh holy city home to the magnificent Golden Temple.",
+    "highlights": [
+      "Golden Temple",
+      "Wagah Border",
+      "Jallianwala Bagh",
+      "Punjabi cuisine"
+    ],
+    "image": "https://images.unsplash.com/photo-1591292975342-a5f80ed0cd81?w=800",
+    "bestTime": "October to March",
+    "avgCost": 400,
+    "rating": 4.8,
+    "reviews": 1456
+  },
+  {
+    "id": "dest-india-012",
+    "name": "Rishikesh",
+    "location": "India",
+    "region": "Asia",
+    "category": "adventure",
+    "description": "Yoga capital on the Ganges with river rafting and spiritual retreats.",
+    "highlights": [
+      "Yoga retreats",
+      "River rafting",
+      "Laxman Jhula",
+      "Beatles Ashram"
+    ],
+    "image": "https://images.unsplash.com/photo-1561361513-2d000a50f0dc?w=800",
+    "bestTime": "September to November, March to May",
+    "avgCost": 350,
+    "rating": 4.6,
+    "reviews": 1234
+  },
+  {
+    "id": "dest-india-013",
+    "name": "Haridwar",
+    "location": "India",
+    "region": "Asia",
+    "category": "cultural",
+    "description": "Sacred Hindu city on the Ganges with evening aarti ceremonies.",
+    "highlights": [
+      "Ganga Aarti",
+      "Har Ki Pauri",
+      "Mansa Devi Temple",
+      "Pilgrimage site"
+    ],
+    "image": "https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?w=800",
+    "bestTime": "October to February",
+    "avgCost": 300,
+    "rating": 4.5,
+    "reviews": 892
+  },
+  {
+    "id": "dest-india-014",
+    "name": "Shimla",
+    "location": "India",
+    "region": "Asia",
+    "category": "mountain",
+    "description": "Colonial hill station with toy train, pine forests, and mountain views.",
+    "highlights": [
+      "Mall Road",
+      "Toy train",
+      "Jakhu Temple",
+      "Colonial architecture"
+    ],
+    "image": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800",
+    "bestTime": "March to June, December to January",
+    "avgCost": 500,
+    "rating": 4.4,
+    "reviews": 1045
+  }
+]

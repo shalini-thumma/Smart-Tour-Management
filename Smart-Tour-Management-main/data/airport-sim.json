@@ -1,0 +1,191 @@
+{
+  "dest-eur-001": {
+    "airport": {
+      "name": "Paris Charles de Gaulle (CDG)",
+      "lat": 49.0097,
+      "lng": 2.5479
+    },
+    "simShops": [
+      {
+        "name": "Relay / newsstand SIM (Terminal 2)",
+        "lat": 49.0104,
+        "lng": 2.5491,
+        "note": "Prepaid SIM cards often sold at Relay and telecom kiosks in T2."
+      },
+      {
+        "name": "Boutique telecom (landside)",
+        "lat": 49.0089,
+        "lng": 2.5455,
+        "note": "Check arrivals level for dedicated mobile shops."
+      }
+    ]
+  },
+  "dest-eur-005": {
+    "airport": {
+      "name": "London Heathrow (LHR)",
+      "lat": 51.47,
+      "lng": -0.4543
+    },
+    "simShops": [
+      {
+        "name": "WHSmith / SIM packs (T5)",
+        "lat": 51.4712,
+        "lng": -0.4528,
+        "note": "Major terminals have convenience stores with prepaid SIMs."
+      },
+      {
+        "name": "SIM services (Central area)",
+        "lat": 51.4695,
+        "lng": -0.456,
+        "note": "Look for mobile operator counters in arrivals."
+      }
+    ]
+  },
+  "dest-eur-018": {
+    "airport": {
+      "name": "Istanbul Airport (IST)",
+      "lat": 41.2753,
+      "lng": 28.7519
+    },
+    "simShops": [
+      {
+        "name": "Operator kiosks (International arrivals)",
+        "lat": 41.2761,
+        "lng": 28.7534,
+        "note": "Turkish operators often have desks right after baggage claim."
+      },
+      {
+        "name": "Retail concourse",
+        "lat": 41.2746,
+        "lng": 28.7502,
+        "note": "Compare tourist data plans before purchase."
+      }
+    ]
+  },
+  "dest-asia-001": {
+    "airport": {
+      "name": "Bangkok Suvarnabhumi (BKK)",
+      "lat": 13.69,
+      "lng": 100.7501
+    },
+    "simShops": [
+      {
+        "name": "AIS / True / dtac counters",
+        "lat": 13.6908,
+        "lng": 100.7514,
+        "note": "Tourist SIMs with data are common at arrivals hall counters."
+      },
+      {
+        "name": "7-Eleven (airport branch, landside)",
+        "lat": 13.6892,
+        "lng": 100.7488,
+        "note": "Some branches sell prepaid top-ups; verify SIM availability."
+      }
+    ]
+  },
+  "dest-asia-004": {
+    "airport": {
+      "name": "Singapore Changi (SIN)",
+      "lat": 1.3644,
+      "lng": 103.9915
+    },
+    "simShops": [
+      {
+        "name": "Changi Recommends / telco booths",
+        "lat": 1.3652,
+        "lng": 103.9924,
+        "note": "Multiple terminals have Singtel, StarHub, M1 tourist SIMs."
+      },
+      {
+        "name": "7-Eleven (terminal convenience)",
+        "lat": 1.3636,
+        "lng": 103.9904,
+        "note": "Tourist SIM cards often stocked at airport convenience stores."
+      }
+    ]
+  },
+  "dest-asia-008": {
+    "airport": {
+      "name": "Tokyo Narita (NRT)",
+      "lat": 35.7647,
+      "lng": 140.3864
+    },
+    "simShops": [
+      {
+        "name": "SIM vending / rental (T1)",
+        "lat": 35.7654,
+        "lng": 140.3875,
+        "note": "Look for pocket Wi‑Fi and SIM vending near arrivals."
+      },
+      {
+        "name": "Lawson / convenience (landside)",
+        "lat": 35.7639,
+        "lng": 140.3852,
+        "note": "Some airport stores carry prepaid data SIMs for visitors."
+      }
+    ]
+  },
+  "dest-asia-015": {
+    "airport": {
+      "name": "Dubai International (DXB)",
+      "lat": 25.2532,
+      "lng": 55.3657
+    },
+    "simShops": [
+      {
+        "name": "du / Etisalat (T1/T3)",
+        "lat": 25.254,
+        "lng": 55.3668,
+        "note": "Official counters for tourist plans in arrivals areas."
+      },
+      {
+        "name": "WHSmith / electronics retail",
+        "lat": 25.2524,
+        "lng": 55.3645,
+        "note": "Check for prepaid data packs in duty-free retail zones."
+      }
+    ]
+  },
+  "dest-india-002": {
+    "airport": {
+      "name": "Delhi Indira Gandhi International (DEL)",
+      "lat": 28.5562,
+      "lng": 77.1
+    },
+    "simShops": [
+      {
+        "name": "Airtel / Jio / Vi (Arrivals)",
+        "lat": 28.557,
+        "lng": 77.1012,
+        "note": "Major Indian operators have counters; bring ID for SIM activation."
+      },
+      {
+        "name": "Retail kiosks (T3)",
+        "lat": 28.5554,
+        "lng": 77.0988,
+        "note": "Compare tourist recharge packs before leaving the airport."
+      }
+    ]
+  },
+  "dest-americas-001": {
+    "airport": {
+      "name": "New York JFK (JFK)",
+      "lat": 40.6413,
+      "lng": -73.7781
+    },
+    "simShops": [
+      {
+        "name": "InMotion / tech retail (T4)",
+        "lat": 40.6421,
+        "lng": -73.7768,
+        "note": "SIMs from major US carriers; verify your phone is unlocked."
+      },
+      {
+        "name": "Hudson / convenience",
+        "lat": 40.6405,
+        "lng": -73.7792,
+        "note": "Some newsstands sell prepaid SIM starter kits."
+      }
+    ]
+  }
+}
